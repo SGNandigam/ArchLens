@@ -1,0 +1,516 @@
+{
+  "solution": {
+    "name": "NeuralNetMac",
+    "filePath": "/Users/saigopinandigam/Projects/NeuralNetMac/NeuralNetMac.sln",
+    "projects": [
+      {
+        "name": "NeuralNetMac",
+        "filePath": "/Users/saigopinandigam/Projects/NeuralNetMac/NeuralNetMac/NeuralNetMac.csproj",
+        "assemblyName": "NeuralNetMac",
+        "targetFramework": "net9.0",
+        "namespaces": [
+          {
+            "name": "SimpleGAN",
+            "projectName": "NeuralNetMac",
+            "types": [
+              {
+                "name": "Program",
+                "fullName": "SimpleGAN.Program",
+                "namespace": "SimpleGAN",
+                "projectName": "NeuralNetMac",
+                "kind": "class",
+                "accessModifier": "internal",
+                "baseType": "object",
+                "implementedInterfaces": [],
+                "methods": [
+                  {
+                    "name": "Main",
+                    "fullName": "SimpleGAN.Program.Main(string[])",
+                    "returnType": "void",
+                    "parameters": [
+                      {
+                        "name": "args",
+                        "type": "string[]",
+                        "isOptional": false
+                      }
+                    ],
+                    "accessModifier": "private",
+                    "isStatic": true,
+                    "isAbstract": false,
+                    "isVirtual": false,
+                    "isOverride": false,
+                    "isAsync": false,
+                    "invocations": [
+                      "System.Console.Clear",
+                      "System.Console.WriteLine",
+                      "System.Console.WriteLine",
+                      "System.Console.WriteLine",
+                      "System.Console.WriteLine",
+                      "System.Console.WriteLine",
+                      "System.Console.ReadLine",
+                      "System.Random.NextDouble",
+                      "System.Random.NextDouble",
+                      "SimpleGAN.Discriminator.Train",
+                      "System.Random.NextDouble",
+                      "SimpleGAN.Generator.FeedForward",
+                      "SimpleGAN.Discriminator.Train",
+                      "System.Random.NextDouble",
+                      "SimpleGAN.Generator.FeedForward",
+                      "SimpleGAN.Discriminator.FeedForward",
+                      "SimpleGAN.Generator.BackPropagate",
+                      "System.Console.WriteLine",
+                      "System.Console.ResetColor",
+                      "System.Console.WriteLine",
+                      "System.Console.WriteLine",
+                      "System.Console.WriteLine",
+                      "System.Console.WriteLine",
+                      "System.Threading.Thread.Sleep",
+                      "System.Console.WriteLine",
+                      "System.Console.WriteLine",
+                      "SimpleGAN.Generator.FeedForward",
+                      "System.Random.NextDouble",
+                      "System.Console.WriteLine",
+                      "System.Console.ReadKey"
+                    ],
+                    "attributes": [],
+                    "filePath": "/Users/saigopinandigam/Projects/NeuralNetMac/NeuralNetMac/Program.cs",
+                    "lineNumber": 8
+                  }
+                ],
+                "properties": [],
+                "fields": [],
+                "constructorParameters": [],
+                "attributes": [],
+                "isAbstract": false,
+                "isStatic": false,
+                "isSealed": false,
+                "isGeneric": false,
+                "filePath": "/Users/saigopinandigam/Projects/NeuralNetMac/NeuralNetMac/Program.cs",
+                "lineNumber": 6,
+                "metrics": {
+                  "typeName": "SimpleGAN.Program",
+                  "projectName": "NeuralNetMac",
+                  "fanIn": 0,
+                  "fanOut": 2,
+                  "methodCount": 1,
+                  "propertyCount": 0,
+                  "dependencyCount": 2,
+                  "instabilityIndex": 1,
+                  "abstractnessIndex": 0
+                }
+              },
+              {
+                "name": "Discriminator",
+                "fullName": "SimpleGAN.Discriminator",
+                "namespace": "SimpleGAN",
+                "projectName": "NeuralNetMac",
+                "kind": "class",
+                "accessModifier": "internal",
+                "baseType": "object",
+                "implementedInterfaces": [],
+                "methods": [
+                  {
+                    "name": "FeedForward",
+                    "fullName": "SimpleGAN.Discriminator.FeedForward(double, double)",
+                    "returnType": "double",
+                    "parameters": [
+                      {
+                        "name": "i1",
+                        "type": "double",
+                        "isOptional": false
+                      },
+                      {
+                        "name": "i2",
+                        "type": "double",
+                        "isOptional": false
+                      }
+                    ],
+                    "accessModifier": "public",
+                    "isStatic": false,
+                    "isAbstract": false,
+                    "isVirtual": false,
+                    "isOverride": false,
+                    "isAsync": false,
+                    "invocations": [
+                      "SimpleGAN.Discriminator.Sigmoid"
+                    ],
+                    "attributes": [],
+                    "filePath": "/Users/saigopinandigam/Projects/NeuralNetMac/NeuralNetMac/Program.cs",
+                    "lineNumber": 102
+                  },
+                  {
+                    "name": "Train",
+                    "fullName": "SimpleGAN.Discriminator.Train(double, double, double)",
+                    "returnType": "void",
+                    "parameters": [
+                      {
+                        "name": "i1",
+                        "type": "double",
+                        "isOptional": false
+                      },
+                      {
+                        "name": "i2",
+                        "type": "double",
+                        "isOptional": false
+                      },
+                      {
+                        "name": "target",
+                        "type": "double",
+                        "isOptional": false
+                      }
+                    ],
+                    "accessModifier": "public",
+                    "isStatic": false,
+                    "isAbstract": false,
+                    "isVirtual": false,
+                    "isOverride": false,
+                    "isAsync": false,
+                    "invocations": [
+                      "SimpleGAN.Discriminator.FeedForward"
+                    ],
+                    "attributes": [],
+                    "filePath": "/Users/saigopinandigam/Projects/NeuralNetMac/NeuralNetMac/Program.cs",
+                    "lineNumber": 108
+                  },
+                  {
+                    "name": "GetWeight",
+                    "fullName": "SimpleGAN.Discriminator.GetWeight(int)",
+                    "returnType": "double",
+                    "parameters": [
+                      {
+                        "name": "index",
+                        "type": "int",
+                        "isOptional": false
+                      }
+                    ],
+                    "accessModifier": "public",
+                    "isStatic": false,
+                    "isAbstract": false,
+                    "isVirtual": false,
+                    "isOverride": false,
+                    "isAsync": false,
+                    "invocations": [],
+                    "attributes": [],
+                    "filePath": "/Users/saigopinandigam/Projects/NeuralNetMac/NeuralNetMac/Program.cs",
+                    "lineNumber": 120
+                  },
+                  {
+                    "name": "Sigmoid",
+                    "fullName": "SimpleGAN.Discriminator.Sigmoid(double)",
+                    "returnType": "double",
+                    "parameters": [
+                      {
+                        "name": "x",
+                        "type": "double",
+                        "isOptional": false
+                      }
+                    ],
+                    "accessModifier": "private",
+                    "isStatic": false,
+                    "isAbstract": false,
+                    "isVirtual": false,
+                    "isOverride": false,
+                    "isAsync": false,
+                    "invocations": [
+                      "System.Math.Exp"
+                    ],
+                    "attributes": [],
+                    "filePath": "/Users/saigopinandigam/Projects/NeuralNetMac/NeuralNetMac/Program.cs",
+                    "lineNumber": 121
+                  }
+                ],
+                "properties": [],
+                "fields": [
+                  {
+                    "name": "weights",
+                    "type": "double[]",
+                    "accessModifier": "private",
+                    "isStatic": false,
+                    "isReadOnly": false
+                  },
+                  {
+                    "name": "bias",
+                    "type": "double",
+                    "accessModifier": "private",
+                    "isStatic": false,
+                    "isReadOnly": false
+                  }
+                ],
+                "constructorParameters": [],
+                "attributes": [],
+                "isAbstract": false,
+                "isStatic": false,
+                "isSealed": false,
+                "isGeneric": false,
+                "filePath": "/Users/saigopinandigam/Projects/NeuralNetMac/NeuralNetMac/Program.cs",
+                "lineNumber": 96,
+                "metrics": {
+                  "typeName": "SimpleGAN.Discriminator",
+                  "projectName": "NeuralNetMac",
+                  "fanIn": 2,
+                  "fanOut": 0,
+                  "methodCount": 4,
+                  "propertyCount": 0,
+                  "dependencyCount": 0,
+                  "instabilityIndex": 0,
+                  "abstractnessIndex": 0
+                }
+              },
+              {
+                "name": "Generator",
+                "fullName": "SimpleGAN.Generator",
+                "namespace": "SimpleGAN",
+                "projectName": "NeuralNetMac",
+                "kind": "class",
+                "accessModifier": "internal",
+                "baseType": "object",
+                "implementedInterfaces": [],
+                "methods": [
+                  {
+                    "name": "FeedForward",
+                    "fullName": "SimpleGAN.Generator.FeedForward(double)",
+                    "returnType": "double[]",
+                    "parameters": [
+                      {
+                        "name": "noise",
+                        "type": "double",
+                        "isOptional": false
+                      }
+                    ],
+                    "accessModifier": "public",
+                    "isStatic": false,
+                    "isAbstract": false,
+                    "isVirtual": false,
+                    "isOverride": false,
+                    "isAsync": false,
+                    "invocations": [
+                      "SimpleGAN.Generator.Sigmoid",
+                      "SimpleGAN.Generator.Sigmoid"
+                    ],
+                    "attributes": [],
+                    "filePath": "/Users/saigopinandigam/Projects/NeuralNetMac/NeuralNetMac/Program.cs",
+                    "lineNumber": 140
+                  },
+                  {
+                    "name": "BackPropagate",
+                    "fullName": "SimpleGAN.Generator.BackPropagate(double, double, SimpleGAN.Discriminator)",
+                    "returnType": "void",
+                    "parameters": [
+                      {
+                        "name": "errorFromCop",
+                        "type": "double",
+                        "isOptional": false
+                      },
+                      {
+                        "name": "copOutput",
+                        "type": "double",
+                        "isOptional": false
+                      },
+                      {
+                        "name": "cop",
+                        "type": "SimpleGAN.Discriminator",
+                        "isOptional": false
+                      }
+                    ],
+                    "accessModifier": "public",
+                    "isStatic": false,
+                    "isAbstract": false,
+                    "isVirtual": false,
+                    "isOverride": false,
+                    "isAsync": false,
+                    "invocations": [
+                      "SimpleGAN.Discriminator.GetWeight",
+                      "SimpleGAN.Discriminator.GetWeight"
+                    ],
+                    "attributes": [],
+                    "filePath": "/Users/saigopinandigam/Projects/NeuralNetMac/NeuralNetMac/Program.cs",
+                    "lineNumber": 151
+                  },
+                  {
+                    "name": "Sigmoid",
+                    "fullName": "SimpleGAN.Generator.Sigmoid(double)",
+                    "returnType": "double",
+                    "parameters": [
+                      {
+                        "name": "x",
+                        "type": "double",
+                        "isOptional": false
+                      }
+                    ],
+                    "accessModifier": "private",
+                    "isStatic": false,
+                    "isAbstract": false,
+                    "isVirtual": false,
+                    "isOverride": false,
+                    "isAsync": false,
+                    "invocations": [
+                      "System.Math.Exp"
+                    ],
+                    "attributes": [],
+                    "filePath": "/Users/saigopinandigam/Projects/NeuralNetMac/NeuralNetMac/Program.cs",
+                    "lineNumber": 170
+                  }
+                ],
+                "properties": [],
+                "fields": [
+                  {
+                    "name": "weightsStudy",
+                    "type": "double[]",
+                    "accessModifier": "private",
+                    "isStatic": false,
+                    "isReadOnly": false
+                  },
+                  {
+                    "name": "biasStudy",
+                    "type": "double",
+                    "accessModifier": "private",
+                    "isStatic": false,
+                    "isReadOnly": false
+                  },
+                  {
+                    "name": "weightsSleep",
+                    "type": "double[]",
+                    "accessModifier": "private",
+                    "isStatic": false,
+                    "isReadOnly": false
+                  },
+                  {
+                    "name": "biasSleep",
+                    "type": "double",
+                    "accessModifier": "private",
+                    "isStatic": false,
+                    "isReadOnly": false
+                  },
+                  {
+                    "name": "lastNoise",
+                    "type": "double",
+                    "accessModifier": "private",
+                    "isStatic": false,
+                    "isReadOnly": false
+                  },
+                  {
+                    "name": "lastOutput",
+                    "type": "double[]",
+                    "accessModifier": "private",
+                    "isStatic": false,
+                    "isReadOnly": false
+                  }
+                ],
+                "constructorParameters": [],
+                "attributes": [],
+                "isAbstract": false,
+                "isStatic": false,
+                "isSealed": false,
+                "isGeneric": false,
+                "filePath": "/Users/saigopinandigam/Projects/NeuralNetMac/NeuralNetMac/Program.cs",
+                "lineNumber": 128,
+                "metrics": {
+                  "typeName": "SimpleGAN.Generator",
+                  "projectName": "NeuralNetMac",
+                  "fanIn": 1,
+                  "fanOut": 1,
+                  "methodCount": 3,
+                  "propertyCount": 0,
+                  "dependencyCount": 1,
+                  "instabilityIndex": 0.5,
+                  "abstractnessIndex": 0
+                }
+              }
+            ]
+          }
+        ],
+        "projectReferences": [],
+        "packageReferences": [
+          "Microsoft.CSharp",
+          "Microsoft.VisualBasic.Core",
+          "Microsoft.VisualBasic",
+          "Microsoft.Win32.Primitives",
+          "WindowsBase"
+        ],
+        "inferredLayer": "unknown"
+      }
+    ],
+    "dependencies": [
+      {
+        "source": "SimpleGAN.Program",
+        "target": "SimpleGAN.Discriminator",
+        "type": "methodInvocation",
+        "weight": 1,
+        "metadata": "Calls: SimpleGAN.Discriminator.Train"
+      },
+      {
+        "source": "SimpleGAN.Program",
+        "target": "SimpleGAN.Generator",
+        "type": "methodInvocation",
+        "weight": 1,
+        "metadata": "Calls: SimpleGAN.Generator.FeedForward"
+      },
+      {
+        "source": "SimpleGAN.Generator",
+        "target": "SimpleGAN.Discriminator",
+        "type": "methodInvocation",
+        "weight": 1,
+        "metadata": "Calls: SimpleGAN.Discriminator.GetWeight"
+      }
+    ],
+    "flowChains": [],
+    "metrics": {
+      "totalProjects": 1,
+      "totalNamespaces": 1,
+      "totalTypes": 3,
+      "totalMethods": 8,
+      "totalInterfaces": 0,
+      "totalClasses": 3,
+      "circularDependencyCount": 0,
+      "layerViolationCount": 0,
+      "godClassCount": 0,
+      "highCouplingCount": 0,
+      "unusedServiceCount": 0,
+      "flowChainCount": 0,
+      "maxFanIn": 2,
+      "maxFanOut": 2,
+      "averageFanIn": 1,
+      "averageFanOut": 1,
+      "typeMetrics": [
+        {
+          "typeName": "SimpleGAN.Program",
+          "projectName": "NeuralNetMac",
+          "fanIn": 0,
+          "fanOut": 2,
+          "methodCount": 1,
+          "propertyCount": 0,
+          "dependencyCount": 2,
+          "instabilityIndex": 1,
+          "abstractnessIndex": 0
+        },
+        {
+          "typeName": "SimpleGAN.Discriminator",
+          "projectName": "NeuralNetMac",
+          "fanIn": 2,
+          "fanOut": 0,
+          "methodCount": 4,
+          "propertyCount": 0,
+          "dependencyCount": 0,
+          "instabilityIndex": 0,
+          "abstractnessIndex": 0
+        },
+        {
+          "typeName": "SimpleGAN.Generator",
+          "projectName": "NeuralNetMac",
+          "fanIn": 1,
+          "fanOut": 1,
+          "methodCount": 3,
+          "propertyCount": 0,
+          "dependencyCount": 1,
+          "instabilityIndex": 0.5,
+          "abstractnessIndex": 0
+        }
+      ]
+    },
+    "issues": [],
+    "analyzedAt": "2026-02-16T16:15:33.770162Z"
+  },
+  "timestamp": "2026-02-16T16:15:35.4551Z",
+  "duration": "00:00:01.7087540",
+  "toolVersion": "1.0.0"
+}
